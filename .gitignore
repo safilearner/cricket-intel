@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.mlruns/
+.ipynb_checkpoints/
+data/raw/
+pgdata/
+qdrantdata/
